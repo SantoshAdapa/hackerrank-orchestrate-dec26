@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "case_132",
+    "call_type": "creative_clearance_vision",
+    "expected_delivery": "delivery_2025",
+    "cue": "The actual product still shows an Apple Watch close-up; the other still shows AirPods Max. Authorization requires the watch."
+  },
+  {
+    "case_id": "case_379",
+    "call_type": "served_video_window",
+    "expected_delivery": "delivery_2220",
+    "cue": "Within the recorded opening window, the presenter is visibly seated at an open laptop. The other delivery starts with a discussion shot without a laptop."
+  }
+]

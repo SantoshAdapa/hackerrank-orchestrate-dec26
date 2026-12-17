@@ -1,0 +1,14 @@
+{
+  "provider": "Ollama (local)",
+  "api_url": "http://127.0.0.1:11435",
+  "model": "qwen3-vl:4b",
+  "model_digest": "a1b29c246319cdcb1f3842f36d29f198f737c0cf516ba1bcba34b1b974e87980",
+  "runtime_version": "0.40.22",
+  "serve_environment": {
+    "OLLAMA_HOST": "127.0.0.1:11435",
+    "OLLAMA_NO_CLOUD": "1",
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_MAX_LOADED_MODELS": "1"
+  },
+  "generate_options": {"num_ctx": 12288, "num_predict": 240, "temperature": 0, "seed": 37}
+}
